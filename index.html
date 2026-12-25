@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mia'nın bakım kartı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+    <div class="brand"><span> MIA / DAILY</span>
+    <span>♡</span>
+    </div>
+
+    <header class="hero">
+
+        <figure class="polaroid">
+            <img
+            src="images/mia-cover.jpeg"
+            alt="mia'nın sevimli halleri"
+            id="mia-photo"
+            >
+            <figcaption>minik kızımız ♡</figcaption>
+        </figure>
+
+        <div class="hero-text">
+            <span class="eyebrow">evin prensesi</span>
+            <h1>Mia'nın<br>bakım kartı</h1>
+            <p>yaramaz kızımız<br>mutluluk kaynağımız </p>
+        </div>
+    </header>
+
+    <div class="section-heading">
+        <h2>Bugünün rutini</h2>
+        <span></span>
+    </div>
+  <label class="task">
+        <span class="task-icon">🐟</span>
+        <span class="task-text">
+            <strong>Mama verildi</strong>
+            <small>Minik gurmenin öğünü</small>
+        </span>
+        <input type="checkbox" id="mama">
+    </label>
+
+    <label class="task">
+        <span class="task-icon">🫧</span>
+        <span class="task-text">
+            <strong>Su tazelendi</strong>
+            <small>Her zaman taze</small>
+        </span>
+        <input type="checkbox" id="su">
+    </label>
+
+    <label class="task">
+        <span class="task-icon">🧺</span>
+        <span class="task-text">
+            <strong>Kum temizlendi</strong>
+            <small>Prensesin temiz alanı</small>
+        </span>
+        <input type="checkbox" id="kum">
+    </label>
+
+    <div class="progress-area">
+        <div class="progress-track">
+            <div id="progress-fill"></div>
+        </div>
+        <p id="progress" aria-live="polite">0/3</p>
+    </div>
+
+    <footer>
+        mia için, nurgül'den sevgiyle ♡
+    </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

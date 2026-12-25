@@ -1,0 +1,445 @@
+
+/* ─── BOUTIQUE POLAROID ─── */
+
+:root {
+    --rose: #B47D91;
+    --rose-dark: #946477;
+    --rose-light: #EED6DE;
+    --ink: #62464F;
+    --muted: #846773;
+    --cream: #FFFCFA;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* ARKA PLAN */
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    background-color: #F8F3F0;
+    background-image:
+        radial-gradient(
+            ellipse at 10% 15%,
+            #FFFDF8 0%,
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 90% 80%,
+            #E5BCCB 0%,
+            transparent 60%
+        ),
+        linear-gradient(
+            135deg,
+            #F8F3F0,
+            #EED6DE,
+            #F7EDE4
+        );
+
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ANA KART */
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    padding: 26px;
+
+    background: rgba(255, 252, 250, 0.72);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+
+    border: 1.5px solid rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+
+    box-shadow:
+        0 24px 70px rgba(98, 70, 79, 0.13),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+
+/* MARKA BAŞLIĞI */
+
+.brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--rose-dark);
+
+    margin-bottom: 24px;
+}
+
+.brand span:last-child {
+    font-size: 26px;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+
+/* FOTOĞRAF VE BAŞLIK ALANI */
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 18px;
+
+    padding: 6px 0 28px;
+    margin-bottom: 22px;
+
+    border-bottom: 1px solid #E5D2D9;
+}
+
+
+/* POLAROID FOTOĞRAF */
+
+.polaroid {
+    margin: 0;
+    padding: 8px 8px 12px;
+
+    background: #FFFFFF;
+    border: 1px solid #F0E7E3;
+    border-radius: 4px;
+
+    box-shadow: 0 8px 22px rgba(98, 70, 79, 0.13);
+
+    transform: rotate(-3deg);
+}
+
+.polaroid img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 2px;
+    filter: brightness(1.08) saturate(0.85);
+}
+
+.polaroid figcaption {
+    margin-top: 10px;
+
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 11px;
+    font-style: italic;
+    text-align: center;
+    color: var(--rose-dark);
+}
+
+
+/* TİPOGRAFİ */
+
+.hero-text {
+    text-align: center;
+    min-width: 0;
+}
+
+.eyebrow {
+    display: block;
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: var(--rose-dark);
+
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(24px, 7vw, 34px);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -1px;
+
+    margin: 0;
+}
+
+.hero-text p {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--muted);
+
+    margin: 14px 0 0;
+}
+
+
+/* GÖREV BÖLÜMÜ BAŞLIĞI */
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 16px;
+}
+
+.section-heading h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.section-heading span {
+    color: var(--rose-dark);
+    font-size: 20px;
+}
+
+
+/* GÖREV KARTLARI */
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-height: 72px;
+    padding: 12px;
+    margin-bottom: 10px;
+
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid #EBDCE1;
+    border-radius: 18px;
+
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.2s ease;
+}
+
+.task:active {
+    transform: scale(0.98);
+}
+
+.task-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #F2E3E8;
+    border-radius: 13px;
+    font-size: 20px;
+}
+
+.task-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-text strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.task-text small {
+    display: block;
+
+    margin-top: 4px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+
+/* ÖZEL YUVARLAK CHECKBOX */
+
+.task input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    flex-shrink: 0;
+
+    border: 1.5px solid var(--rose-dark);
+    border-radius: 50%;
+    background: var(--cream);
+
+    display: grid;
+    place-content: center;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.task input[type="checkbox"]::before {
+    content: "";
+    width: 6px;
+    height: 10px;
+
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+
+    transform: rotate(45deg) scale(0);
+    transition: transform 0.2s ease;
+}
+
+.task input[type="checkbox"]:checked {
+    background: var(--rose-dark);
+}
+
+.task input[type="checkbox"]:checked::before {
+    transform: rotate(45deg) scale(1);
+}
+
+.task input[type="checkbox"]:focus-visible {
+    outline: 3px solid var(--rose);
+    outline-offset: 4px;
+}
+
+
+/* TAMAMLANAN GÖREV */
+
+.task:has(input:checked) {
+    background: #EED6DE;
+    border-color: #C994A7;
+}
+
+.task:has(input:checked) .task-text strong {
+    text-decoration: line-through;
+    opacity: 0.8;
+}
+
+.task:has(input:checked) .task-icon {
+    background: rgba(255, 255, 255, 0.65);
+}
+
+
+/* İLERLEME ÇUBUĞU */
+
+.progress-area {
+    margin-top: 24px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 7px;
+
+    background: #EADBE0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #D4A5B5,
+        #946477
+    );
+
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+#progress {
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.6;
+    color: var(--rose-dark);
+
+    margin: 12px 0 0;
+}
+
+
+/* ALT İMZA */
+
+footer {
+    margin-top: 22px;
+    padding-top: 18px;
+
+    border-top: 1px solid #E5D2D9;
+
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+}
+
+
+/* KÜÇÜK TELEFONLAR */
+
+@media (max-width: 360px) {
+    body {
+        padding: 12px;
+    }
+
+    .card {
+        padding: 20px;
+        border-radius: 24px;
+    }
+
+    .hero {
+        gap: 12px;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .task {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .task-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .task-text strong {
+        font-size: 13px;
+    }
+}
+
+
+/* ERİŞİLEBİLİRLİK */
+
+@media (prefers-reduced-motion: reduce) {
+    .task,
+    .task input,
+    .task input::before,
+    #progress-fill {
+        transition: none;
+    }
+
+    .task:active {
+        transform: none;
+    }
+}
