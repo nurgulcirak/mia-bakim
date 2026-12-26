@@ -1,109 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mia'nın bakım kartı</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<main class="card">
-    <div class="brand"><span> MIA / DAILY</span>
-    <span>♡</span>
-    </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mia'nın bakım kartı</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <div class="brand">
+        <span> MIA / DAILY</span>
+        <span>♡</span>
+      </div>
 
-    <header class="hero">
-
+      <header class="hero">
         <figure class="polaroid">
-            <img
+          <img
             src="images/mia-cover.jpeg"
             alt="mia'nın sevimli halleri"
             id="mia-photo"
-            >
-            <figcaption>minik kızımız ♡</figcaption>
+          />
+          <figcaption>minik kızımız ♡</figcaption>
         </figure>
 
         <div class="hero-text">
-            <span class="eyebrow">evin prensesi</span>
-            <h1>Mia'nın<br>bakım kartı</h1>
-            <p>yaramaz kızımız<br>mutluluk kaynağımız </p>
+          <span class="eyebrow">evin prensesi</span>
+          <h1>Mia'nın<br />bakım kartı</h1>
+          <p>yaramaz kızımız<br />mutluluk kaynağımız</p>
         </div>
-    </header>
+      </header>
 
-    <div class="section-heading">
+      <div class="section-heading">
         <h2>Bugünün rutini</h2>
         <span></span>
-    </div>
-  <label class="task">
+      </div>
+      <label class="task">
         <span class="task-icon">🐟</span>
         <span class="task-text">
-            <strong>Mama verildi</strong>
-            <small>Minik gurmenin öğünü</small>
-            <small id="mama-time"></small>
+          <strong>Mama verildi</strong>
+          <small>Minik gurmenin öğünü</small>
+          <small id="mama-time"></small>
         </span>
-        <input type="checkbox" id="mama">
-    </label>
+        <input type="checkbox" id="mama" />
+      </label>
 
-    <label class="task">
+      <label class="task">
         <span class="task-icon">🫧</span>
         <span class="task-text">
-            <strong>Su tazelendi</strong>
-            <small>Her zaman taze</small>
-            <small id="su-time"></small>
+          <strong>Su tazelendi</strong>
+          <small>Her zaman taze</small>
+          <small id="su-time"></small>
         </span>
-        <input type="checkbox" id="su">
-    </label>
+        <input type="checkbox" id="su" />
+      </label>
 
-    <label class="task">
+      <label class="task">
         <span class="task-icon">🧺</span>
         <span class="task-text">
-            <strong>Kum temizlendi</strong>
-            <small>Prensesin temiz alanı</small>
-            <small id="kum-time"></small>
+          <strong>Kum temizlendi</strong>
+          <small>Prensesin temiz alanı</small>
+          <small id="kum-time"></small>
         </span>
-        <input type="checkbox" id="kum">
-    </label>
+        <input type="checkbox" id="kum" />
+      </label>
 
-    <div class="progress-area">
+      <div class="progress-area">
         <div class="progress-track">
-            <div id="progress-fill"></div>
+          <div id="progress-fill"></div>
         </div>
         <p id="progress" aria-live="polite">0/3</p>
-    </div>
+      </div>
 
-    <section class="history-section">
+      <section class="history-section">
         <div class="section-heading">
-            <h2>mia'nın günlüğü</h2>
-        <span></span>
-          </div>
+          <h2>mia'nın günlüğü</h2>
+          <span></span>
+        </div>
 
-          <div id="history-list"></div>
-          <section class="weekly-section">
-            <header class="weekly-header">
+        <div id="history-list"></div>
+        <section class="weekly-section">
+          <header class="weekly-header">
             <span class="pixel-moon"></span>
             <h3>gece yarısı arıları</h3>
             <p>haftalık bakım takvimi</p>
-</header>
+          </header>
 
-<div id="weekly-calendar"></div>
+          <div id="weekly-calendar"></div>
 
-<p id="weekly-summary"></p>
-<div class="weekly-track">
-    <div id="weekly-fill"></div>
-</div>
-<p class="weekly-caption">
-    bu hafta neler yaptın??bzzz....bzzz....
-</p>
-          </section>
-    </section>
-    <footer>
-        mia için, nurgül'den sevgiyle ♡
-    </footer>
-</main>
-<script src="app.js"></script>
-</body>
+          <p id="weekly-summary"></p>
+          <div class="weekly-track">
+            <div id="weekly-fill"></div>
+          </div>
+          <p class="weekly-caption">bu hafta neler yaptın??bzzz....bzzz....</p>
+        </section>
+      </section>
+
+      <section class="notes-section">
+        <img
+          src="images/mia-sticker.png"
+          alt="mia stickerı"
+          class="notes-sticker"
+        />
+        <h2>mia için notlar</h2>
+
+        <div class="notes-book">
+          <label for="note-input">bugünden küçük bir not bırak</label>
+
+          <textarea
+            id="note-input"
+            placeholder="mia bugün ne yaptı?"
+            rows="3"
+          ></textarea>
+
+          <button type="button" id="add-note" aria-label="not ekle">
+            <span class="paw-toe toe-1"></span>
+            <span class="paw-toe toe-2"></span>
+            <span class="paw-toe toe-3"></span>
+            <span class="paw-toe toe-4"></span>
+            <span class="paw-pad">+</span>
+          </button>
+
+          <ul id="notes-list"></ul>
+        </div>
+      </section>
+      <footer>mia için, nurgül'den sevgiyle ♡</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
 </html>

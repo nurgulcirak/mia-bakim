@@ -1,5 +1,11 @@
-# Mia'nın Bakım Kartı — V2
+# Mia'nın Bakım Kartı — V3
 
-Mia'nın günlük bakım rutinini takip etmek için HTML, CSS ve Vanilla JavaScript ile geliştirdiğim mobil uyumlu bir web uygulaması. Görev ve saat takibi, tarihe bağlı günlük sıfırlama, retro piksel temalı bakım geçmişi, piksel arı temalı haftalık takvim ve ilerleme istatistikleri içerir. Veriler LocalStorage ile kullanıcının tarayıcısında saklanır ve cihazlar arasında senkronize edilmez.
+Mia'nın günlük bakım rutinini takip etmek için HTML, CSS ve Vanilla JavaScript ile geliştirdiğim kişisel bir web uygulaması.
+
+Günlük görev ve saat takibi, otomatik günlük sıfırlama, retro piksel temalı bakım geçmişi, haftalık bakım takvimi ve ilerleme istatistikleri içerir.
+
+V3 ile birlikte scrapbook tarzında spiralli bir not defteri, tarihli not ekleme ve silme özellikleri, CSS ile tasarlanan pati butonu ve Mia'nın fotoğrafından hazırlanan sticker eklendi.
+
+Veriler LocalStorage ile kullanıcının tarayıcısında saklanır ve cihazlar arasında senkronize edilmez.
 
 mia için, nurgül'den sevgiyle ♡
