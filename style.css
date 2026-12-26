@@ -1,6 +1,3 @@
-
-/* ─── BOUTIQUE POLAROID ─── */
-
 :root {
     --rose: #B47D91;
     --rose-dark: #946477;
@@ -14,8 +11,6 @@
     box-sizing: border-box;
 }
 
-
-/* ARKA PLAN */
 
 body {
     margin: 0;
@@ -52,8 +47,6 @@ body {
 }
 
 
-/* ANA KART */
-
 .card {
     width: 100%;
     max-width: 420px;
@@ -71,8 +64,6 @@ body {
         inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
-
-/* MARKA BAŞLIĞI */
 
 .brand {
     display: flex;
@@ -94,7 +85,7 @@ body {
 }
 
 
-/* FOTOĞRAF VE BAŞLIK ALANI */
+/* fotoğraf ve başlık alanı */
 
 .hero {
     display: grid;
@@ -109,7 +100,7 @@ body {
 }
 
 
-/* POLAROID FOTOĞRAF */
+/* polaroid fotoğraf alanı */
 
 .polaroid {
     margin: 0;
@@ -145,8 +136,6 @@ body {
     color: var(--rose-dark);
 }
 
-
-/* TİPOGRAFİ */
 
 .hero-text {
     text-align: center;
@@ -185,7 +174,7 @@ h1 {
 }
 
 
-/* GÖREV BÖLÜMÜ BAŞLIĞI */
+
 
 .section-heading {
     display: flex;
@@ -207,7 +196,7 @@ h1 {
 }
 
 
-/* GÖREV KARTLARI */
+
 
 .task {
     display: flex;
@@ -269,8 +258,6 @@ h1 {
     color: var(--muted);
 }
 
-
-/* ÖZEL YUVARLAK CHECKBOX */
 
 .task input[type="checkbox"] {
     appearance: none;
@@ -441,5 +428,423 @@ footer {
 
     .task:active {
         transform: none;
+    }
+}
+
+.task-text small[id$="-time"] {
+
+color: #a16b83;
+    font-size: 11px;
+    font-weight: 500;
+    margin-top: 4px;
+    font-variant-numeric: tabular-nums;
+
+}
+
+.task-text small[id$="-time"]:empty {
+    display: none;
+}
+
+.history-section {
+    margin-top:  28px;
+    padding: 10px;
+    background: #f3b8cf;
+    border: 4px solid #77465f;
+    border-radius: 0;
+    box-shadow: 6px 6px 0 #77465f;
+    color: #3f2a35;
+    position: relative;
+}
+
+
+.history-section::before {
+    content: "mia <3";
+    display: block;
+    margin-bottom: 14px;
+    padding: 8px 10px;
+    background: #e7efd2;
+    border: 3px solid #34520a;
+    color: #659c38;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.08);
+}
+
+.history-section .section-heading {
+    margin-bottom: 14px;
+    padding: 10px 12px;
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #dfe8ca 0px,
+            #dfe8ca 6px,
+            #d6e0bf 6px,
+            #d6e0bf 12px
+        );
+    border: 3px solid #6f7f59;
+    border-radius: 0;
+}
+
+.history-section .section-heading h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #44503a;
+}
+
+.history-section .section-heading span {
+    display: none;
+}
+
+#history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.history-entry {
+    padding: 12px;
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            #e7efd2 0px,
+            #e7efd2 6px,
+            #dce6c4 6px,
+            #dce6c4 12px
+        );
+    border: 3px solid #6f7f59;
+    border-radius: 0;
+    box-shadow: 5px 5px 0 #93a17d;
+}
+
+.history-date {
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #44503a;
+}
+
+.history-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.history-details span {
+    display: inline-block;
+    padding: 6px 8px;
+    border: 2px solid #6f7f59;
+    background: #f6f8ee;
+    font-size: 11px;
+    font-weight: 700;
+    color: #44503a;
+    border-radius: 0;
+}
+
+.history-details .done {
+    background: #c9d8ae;
+    color: #33402a;
+}
+
+.history-details .pending {
+    background: #f1e3cf;
+    color: #8a6f58;
+}
+.history-section {
+    font-family: 'VT323', monospace;
+}
+
+.history-section::before {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.history-section .section-heading h2 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    line-height: 1.0;
+}
+/* 8-BIT MIA */
+
+.history-section .section-heading {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 10px;
+}
+
+.history-section .section-heading::before {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 65px;
+    background: #536344;
+
+    clip-path: polygon(
+        8% 8%, 23% 8%,
+        23% 15%, 38% 15%,
+        38% 8%, 46% 8%,
+        46% 23%, 54% 23%,
+        54% 46%, 46% 46%,
+        46% 54%, 54% 54%,
+        54% 62%, 62% 62%,
+        62% 77%, 77% 77%,
+        77% 69%, 85% 69%,
+        85% 54%, 92% 54%,
+        92% 77%, 85% 77%,
+        85% 85%, 62% 85%,
+        62% 100%, 38% 100%,
+        38% 92%, 31% 92%,
+        31% 100%, 15% 100%,
+        15% 46%, 0% 46%,
+        0% 23%, 8% 23%
+    );
+}
+
+/*piksel kalp */
+
+.history-hearts {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.pixel-heart {
+    display: inline-block;
+    width: 24px;
+    height: 21px;
+clip-path: polygon(
+    0% 14%, 12.5% 14%,
+        12.5% 0%, 37.5% 0%,
+        37.5% 14%, 62.5% 14%,
+        62.5% 0%, 87.5% 0%,
+        87.5% 14%, 100% 14%,
+        100% 43%, 87.5% 43%,
+        87.5% 57%, 75% 57%,
+        75% 71%, 62.5% 71%,
+        62.5% 86%, 50% 100%,
+        37.5% 86%, 37.5% 71%,
+        25% 71%, 25% 57%,
+        12.5% 57%, 12.5% 43%,
+        0% 43%
+);
+
+.pixel-heart.filled {
+    background: #536344;
+}
+
+.pixel-heart.empty {
+    background:  #B7C39F;
+}
+}
+.history-hearts .pixel-heart {
+    width: 24px;
+    min-width: 24px;
+    height: 21px;
+    flex-shrink: 0;
+}
+
+.history-hearts .pixel-heart.filled {
+    background-color: #536344;
+}
+
+.history-hearts .pixel-heart.empty {
+    background-color: #B7C39F;
+}
+
+/* gece arıları */
+
+.weekly-section {
+    margin-top: 24px;
+    padding: 16px 10px;
+
+    background-color: #212131;
+    background-image:
+        radial-gradient(#ddd1f4 1px, transparent 1px),
+        radial-gradient(#fcf1d5 1px, transparent 1px);
+
+    background-size: 37px 43px, 61px 57px;
+    background-position: 0 0, 18px 25px;
+
+    border: 3px solid #91839E;
+    box-shadow: 5px 5px 0 #55465F;
+
+    color: #D8C9E4;
+    font-family: 'VT323', monospace;
+    text-align: center;
+}
+
+.weekly-header h3 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    line-height: 1.8;
+    color: #F5DDA3;
+    margin: 12px 0;
+}
+
+.weekly-header p {
+    font-size: 16px;
+    margin: 8px 0 20px;
+    color: #C5B7DF;
+}
+
+#weekly-calendar {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 2px;
+}
+
+.bee-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 0;
+    min-width: 0;
+}
+
+.bee-label {
+    font-size: 14px;
+    color: #D8C9E4;
+}
+
+.bee-score {
+    font-size: 15px;
+    color: #F5DDA3;
+}
+
+.bee-day.today {
+    background: rgba(245, 221, 163, 0.08);
+    outline: 1px dashed #F5DDA3;
+}
+
+.weekly-caption {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #C5B7DF;
+    margin: 20px 0 0;
+}
+
+/*pixel arılar*/
+
+.pixel-bee {
+    display: block;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.pixel-bee::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 3px;
+    height: 3px;
+
+        box-shadow:
+        /* kanatlar */
+        6px 0 #E4DDF1,
+        15px 0 #E4DDF1,
+        3px 3px #E4DDF1,
+        6px 3px #E4DDF1,
+        12px 3px #E4DDF1,
+        15px 3px #E4DDF1,
+
+        /* gövde */
+        3px 6px #F2CB71,
+        6px 6px #554638,
+        9px 6px #F2CB71,
+        12px 6px #554638,
+        15px 6px #F2CB71,
+
+        0 9px #554638,
+        3px 9px #F2CB71,
+        6px 9px #554638,
+        9px 9px #F2CB71,
+        12px 9px #554638,
+        15px 9px #F2CB71,
+        18px 9px #554638,
+
+        3px 12px #F2CB71,
+        6px 12px #554638,
+        9px 12px #F2CB71,
+        12px 12px #554638,
+        15px 12px #F2CB71;
+}
+
+/* arıların bakım durumları */
+
+.pixel-bee.level-3 {
+    opacity: 1;
+    filter: drop-shadow(0 0 4px #F2CB71);
+}
+
+.pixel-bee.level-2 {
+    opacity: 0.65;
+}
+
+.pixel-bee.level-1 {
+    opacity: 0.4;
+}
+
+.pixel-bee.level-0 {
+    opacity: 0.2;
+}
+
+.pixel-bee.no-record {
+    visibility: hidden;
+
+}
+/* haftalık hedef */
+
+#weekly-summary {
+    margin: 18px 0 12px;
+     padding-top: 14px;
+
+    border-top: 1px dashed #91839E;
+
+    color: #F5DDA3;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.weekly-track {
+    width: 100%;
+    height: 14px;
+
+    padding: 2px;
+    background: #414158;
+    border: 2px solid #91839E;
+}
+
+#weekly-fill {
+    width: 0%;
+    height: 100%;
+
+    background: repeating-linear-gradient(
+        to right,
+        #F2CB71 0px,
+        #F2CB71 6px,
+        #D9AD59 6px,
+        #D9AD59 8px
+    );
+
+    transition: width 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #weekly-fill {
+        transition: none;
     }
 }

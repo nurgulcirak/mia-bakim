@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -42,6 +43,7 @@
         <span class="task-text">
             <strong>Mama verildi</strong>
             <small>Minik gurmenin öğünü</small>
+            <small id="mama-time"></small>
         </span>
         <input type="checkbox" id="mama">
     </label>
@@ -51,6 +53,7 @@
         <span class="task-text">
             <strong>Su tazelendi</strong>
             <small>Her zaman taze</small>
+            <small id="su-time"></small>
         </span>
         <input type="checkbox" id="su">
     </label>
@@ -60,6 +63,7 @@
         <span class="task-text">
             <strong>Kum temizlendi</strong>
             <small>Prensesin temiz alanı</small>
+            <small id="kum-time"></small>
         </span>
         <input type="checkbox" id="kum">
     </label>
@@ -71,6 +75,31 @@
         <p id="progress" aria-live="polite">0/3</p>
     </div>
 
+    <section class="history-section">
+        <div class="section-heading">
+            <h2>mia'nın günlüğü</h2>
+        <span></span>
+          </div>
+
+          <div id="history-list"></div>
+          <section class="weekly-section">
+            <header class="weekly-header">
+            <span class="pixel-moon"></span>
+            <h3>gece yarısı arıları</h3>
+            <p>haftalık bakım takvimi</p>
+</header>
+
+<div id="weekly-calendar"></div>
+
+<p id="weekly-summary"></p>
+<div class="weekly-track">
+    <div id="weekly-fill"></div>
+</div>
+<p class="weekly-caption">
+    bu hafta neler yaptın??bzzz....bzzz....
+</p>
+          </section>
+    </section>
     <footer>
         mia için, nurgül'den sevgiyle ♡
     </footer>
