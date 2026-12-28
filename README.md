@@ -1,9 +1,24 @@
-# Mia'nın Bakım Kartı — V3
+# Mia'nın Bakım Kartı 🐾
 
-Mia'nın günlük bakım rutinini takip etmek için HTML, CSS ve Vanilla JavaScript ile geliştirdiğim kişisel bir web uygulaması.
+Mia'nın günlük bakımını takip eden küçük bir web uygulaması. JavaScript pratiği yapmak, HTML ve CSS bilgimi geliştirirken de eğlenmek için yaptım.
 
-Günlük görev ve saat takibi, otomatik günlük sıfırlama, retro piksel temalı bakım geçmişi, haftalık bakım takvimi ve ilerleme istatistikleri içerir.
+## Özellikler
 
-V3 ile birlikte scrapbook tarzında spiralli bir not defteri, tarihli not ekleme ve silme özellikleri, CSS ile tasarlanan pati butonu ve Mia'nın fotoğrafından hazırlanan sticker eklendi.
+- Mama, su ve kum takibi, gece yarısı otomatik sıfırlama
+- Bakım geçmişi, arılı haftalık takvim ve bakım serisi
+- Günün sorumlusu ve Mia'nın eksikleri listesi
+- Spiralli not defteri
+- Gece teması
+- JSON olarak yedek indirme ve yükleme
 
-Veriler LocalStorage ile kullanıcının tarayıcısında saklanır ve cihazlar arasında senkronize edilmez.
+## Kullandığım teknolojiler
+
+- **HTML:** Semantik etiketler, formlar, ARIA özellikleri
+- **CSS:** Flexbox, Grid, CSS değişkenleri, media query, `box-shadow` ve `clip-path` ile piksel çizimler
+- **JavaScript:** DOM manipülasyonu, event listener, dizi metotları, `Date`, `async/await`
+- **Tarayıcı API'leri:** LocalStorage, `matchMedia`, Blob
+- **Yayın:** GitHub Pages
+
+Veriler LocalStorage'da tutulur, sunucuya gönderilmez.
+
+mia için, nurgül'den sevgiyle ♡

@@ -3,6 +3,9 @@ const progress = document.getElementById('progress');
 const progressFill = document.getElementById('progress-fill');
 const miaPhoto = document.getElementById('mia-photo');
 let activeDate = getToday();
+
+const CAREGIVERS = ['nurgül', 'kerem']
+
 const taskTimes = {
     mama: null,
     su: null,
@@ -141,6 +144,8 @@ function getWeeklyStats() {
 }
 
 function renderWeeklyStats() {
+    renderCaregiver();
+    renderStreak();
     const summary = document.getElementById('weekly-summary');
     const stats = getWeeklyStats();
 
@@ -444,3 +449,211 @@ function checkDateChange() {
 setInterval(checkDateChange, 1000);
 
 window.addEventListener("focus", checkDateChange);
+
+function isFullDay(day) {
+    return Boolean(day) && countCompleted(day) === 3;
+}
+
+function getStreak() {
+    const history = getHistory();
+    const date = new Date();
+    let streak = 0;
+
+    if (!isFullDay(history[getDateKey(date)])) {
+        date.setDate(date.getDate()-1);
+    }
+    while (isFullDay(history[getDateKey(date)])) {
+        streak++;
+        date.setDate(date.getDate()-1);
+    }
+    return streak;
+}
+
+function renderStreak() {
+    const streak = getStreak();
+
+    document.getElementById('streak').textContent = streak > 0
+    ? `🔥 ${streak} günlük bakım serisi`
+        : 'bugün yeni bir seri başlat';
+}
+
+function getShopping() {
+    const items = readStorage('mia-shopping', []);
+
+    return Array.isArray(items)
+   ? items.filter(item => item && typeof item.text === 'string')
+        : [];
+}
+
+function saveShopping(items) {
+    localStorage.setItem('mia-shopping', JSON.stringify(items));
+    renderShopping();
+}
+
+function renderShopping() {
+    const items = getShopping();
+    const missing = items.filter(item => !item.bought).length;
+
+     const rows = items.map(item => {
+        const row = document.createElement('li');
+        const label = document.createElement('label');
+        const input = document.createElement('input');
+        const text = document.createElement('span');
+
+        input.type = 'checkbox';
+        input.checked = item.bought === true;
+        input.addEventListener('change', () => {
+            toggleBought(item.id, input.checked);
+        });
+        input.id = `shopping-${item.id}`;
+        text.textContent = item.text;
+
+        label.append(input, text);
+        row.appendChild(label);
+
+        return row;
+    });
+
+    document.getElementById('shopping-list').replaceChildren(...rows);
+    document.getElementById('shopping-status').textContent = missing > 0
+        ? `${missing} eksik var`
+        : 'mia\'nın her şeyi tamam ♡';
+    document.getElementById('clear-bought').hidden = missing === items.length;
+}
+
+function toggleBought(id, bought) {
+    saveShopping(getShopping().map(item =>
+        item.id === id ? { ...item, bought } : item
+    ));
+    // Liste yeniden çizildi, klavye odağını aynı kutuya geri ver
+    document.getElementById(`shopping-${id}`)?.focus();
+}
+
+document.getElementById('shopping-form').addEventListener('submit', event => {
+event.preventDefault();
+
+    const input = document.getElementById('shopping-input');
+    const text = input.value.trim();
+
+    if (text === '') return;
+
+    saveShopping([...getShopping(), { id: Date.now(), text, bought: false }]);
+    input.value = '';
+});
+
+document.getElementById('clear-bought').addEventListener('click', () => {
+    saveShopping(getShopping().filter(item => !item.bought));
+    document.getElementById('shopping-input').focus();
+});
+
+renderShopping();
+
+document.getElementById('export-data').
+addEventListener('click', () => {
+    const backup = {
+        care: readStorage('miaCare', null),
+        history: getHistory(),
+        notes: readStorage('mia-notes', [])
+    };
+const blob = new Blob([JSON.stringify(backup, null, 2)], {
+        type: 'application/json'
+});
+ const link = document.createElement('a');
+
+    link.href = URL.createObjectURL(blob);
+    link.download = `mia-yedek-${getToday()}.json`;
+    link.click();
+  
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+});
+
+function isObject(value) {
+    return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isValidBackup(data) {
+    return isObject(data)
+        && (data.care === null || isObject(data.care))
+        && isObject(data.history)
+        && Array.isArray(data.notes)
+        && data.notes.every(note => isObject(note) && typeof note.text === 'string');
+}
+
+document.getElementById('import-data').addEventListener('change', async event => {
+    const input = event.target;
+    const message = document.getElementById('backup-message');
+    const file = input.files[0];
+
+    if (!file) return;
+
+    try {
+        const data = JSON.parse(await file.text());
+
+        if (!isValidBackup(data)) throw new Error('Geçersiz yedek');
+        if (!confirm('Şu anki kayıtların yerine yedek gelecek. Devam edilsin mi?')) return;
+
+        localStorage.setItem('miaCare', JSON.stringify(data.care));
+        localStorage.setItem('miaHistory', JSON.stringify(data.history));
+        localStorage.setItem('mia-notes', JSON.stringify(data.notes));
+        location.reload();
+    } catch (error) {
+        console.warn('Yedek yüklenemedi:', error);
+        message.textContent = 'Yedek yüklenemedi. Dosyayı kontrol et.';
+    } finally {
+        input.value = '';
+    }
+});
+
+function getCaregiver(date) {
+
+    const dayNumber = Date.UTC(
+        date.getFullYear(), date.getMonth(), date.getDate()
+    ) / 86400000
+
+    return CAREGIVERS[dayNumber % CAREGIVERS.length];
+
+}
+
+function renderCaregiver() {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+
+    document.getElementById('caregiver-today').textContent = getCaregiver(new Date());
+    document.getElementById('caregiver-tomorrow').textContent =
+        `yarın: ${getCaregiver(tomorrow)}`;
+}
+
+const themeToggle = document.getElementById('theme-toggle');
+const systemDark = window.matchMedia('(prefers-color-scheme: dark) ');
+
+function getSavedTheme(){
+    try {
+        return localStorage.getItem('mia-theme');
+    } catch (error) {
+        return null;
+    }
+}
+
+function saveTheme(theme) {
+    try {
+        localStorage.setItem('mia-theme', theme);
+    } catch (error) {
+        console.warn('tema kaydedilemedi', error);
+    }
+}
+
+function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
+}
+
+themeToggle.addEventListener('click', () => {
+    const isDark = document.documentElement.dataset.theme === 'dark';
+    const nextTheme = isDark ? 'light' :  'dark';
+
+    applyTheme(nextTheme);
+    saveTheme(nextTheme);
+});
+
+applyTheme(getSavedTheme() ?? (systemDark.matches ? 'dark' : 'light'));
+

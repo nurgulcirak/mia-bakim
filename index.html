@@ -20,7 +20,16 @@
     <main class="card">
       <div class="brand">
         <span> MIA / DAILY</span>
-        <span>♡</span>
+        <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-label="gece teması"
+        aria-pressed="false"
+        >
+       <span class="pixel-moon" aria-hidden="true"></span>
+       </button>
+       <span>♡</span>
       </div>
 
       <header class="hero">
@@ -40,8 +49,17 @@
         </div>
       </header>
 
-      <div class="section-heading">
-        <h2>Bugünün rutini</h2>
+  <section class="caregiver">
+    <span class="pixel-paw" aria-hidden="true"></span>
+<div>
+  <h2>günün sorumlusu</h2>
+  <p id="caregiver-today"></p>
+  <p id="caregiver-tomorrow"></p>
+</div>
+</section>
+
+<div class="section-heading">
+  <h2>bugünün rutini</h2>
         <span></span>
       </div>
       <label class="task">
@@ -79,6 +97,7 @@
           <div id="progress-fill"></div>
         </div>
         <p id="progress" aria-live="polite">0/3</p>
+        <p id="streak"></p>
       </div>
 
       <section class="history-section">
@@ -103,6 +122,27 @@
           </div>
           <p class="weekly-caption">bu hafta neler yaptın??bzzz....bzzz....</p>
         </section>
+      </section>
+
+      <section class="shopping">
+      <span class="pixel-fish" aria-hidden="true"></span>
+        <h2>mia'nın eksikleri</h2>
+
+        <form id="shopping-form">
+          <input
+          type="text"
+          id="shopping-input"
+          aria-label="eksik olan şey"
+          placeholder="mama, kum, yeni oyuncak..."
+          maxlength="48"
+          autocomplete="off"
+          />
+          <button type="submit">ekle</button>
+        </form>
+
+        <ul id="shopping-list"></ul>
+        <p id="shopping-status" role="status"></p>
+        <button type="button" id="clear-bought">alınanları sil</button>
       </section>
 
       <section class="notes-section">
@@ -133,6 +173,14 @@
           <ul id="notes-list"></ul>
         </div>
       </section>
+      <div class="backup">
+        <button type="button"
+        id="export-data">yedek indir</button>
+        <label for="import-data">yedek yükle</label>
+        <input type="file" id="import-data"
+        accept="application/json,.json" />
+        <p id="backup-message" role="status"></p>
+      </div>
       <footer>mia için, nurgül'den sevgiyle ♡</footer>
     </main>
     <script src="app.js"></script>
