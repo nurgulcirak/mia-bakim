@@ -1343,13 +1343,59 @@ footer {
   height: 4px;
   color: #b47d91;
   box-shadow:
-    12px 0, 16px 0, 20px 0, 24px 0, 40px 0,
-    8px 4px, 12px 4px, 16px 4px, 20px 4px, 24px 4px, 28px 4px, 36px 4px, 40px 4px,
-    4px 8px, 8px 8px var(--pixel-ink), 12px 8px, 16px 8px, 20px 8px, 24px 8px, 28px 8px, 32px 8px, 36px 8px,
-    0 12px, 4px 12px, 8px 12px, 12px 12px, 16px 12px, 20px 12px, 24px 12px, 28px 12px, 32px 12px,
-    4px 16px, 8px 16px, 12px 16px, 16px 16px, 20px 16px, 24px 16px, 28px 16px, 32px 16px, 36px 16px,
-    8px 20px, 12px 20px, 16px 20px, 20px 20px, 24px 20px, 28px 20px, 36px 20px, 40px 20px,
-    12px 24px, 16px 24px, 20px 24px, 24px 24px, 40px 24px;
+    12px 0,
+    16px 0,
+    20px 0,
+    24px 0,
+    40px 0,
+    8px 4px,
+    12px 4px,
+    16px 4px,
+    20px 4px,
+    24px 4px,
+    28px 4px,
+    36px 4px,
+    40px 4px,
+    4px 8px,
+    8px 8px var(--pixel-ink),
+    12px 8px,
+    16px 8px,
+    20px 8px,
+    24px 8px,
+    28px 8px,
+    32px 8px,
+    36px 8px,
+    0 12px,
+    4px 12px,
+    8px 12px,
+    12px 12px,
+    16px 12px,
+    20px 12px,
+    24px 12px,
+    28px 12px,
+    32px 12px,
+    4px 16px,
+    8px 16px,
+    12px 16px,
+    16px 16px,
+    20px 16px,
+    24px 16px,
+    28px 16px,
+    32px 16px,
+    36px 16px,
+    8px 20px,
+    12px 20px,
+    16px 20px,
+    20px 20px,
+    24px 20px,
+    28px 20px,
+    36px 20px,
+    40px 20px,
+    12px 24px,
+    16px 24px,
+    20px 24px,
+    24px 24px,
+    40px 24px;
 }
 
 .backup {
@@ -1357,7 +1403,7 @@ footer {
   flex-wrap: wrap;
   justify-content: center;
   gap: 10px;
-margin-top: 28px;
+  margin-top: 28px;
 }
 
 .backup button,
@@ -1367,7 +1413,9 @@ margin-top: 28px;
   border-radius: 12px;
   background: var(--cream);
   color: var(--ink);
-  font: 500 13px "DM Sans", sans-serif;
+  font:
+    500 13px "DM Sans",
+    sans-serif;
   cursor: pointer;
 }
 
@@ -1395,7 +1443,7 @@ margin-top: 28px;
   gap: 16px;
   margin: 0 6px 28px 0;
   padding: 14px;
-   background: var(--leaf-bg);
+  background: var(--leaf-bg);
   border: 4px solid var(--leaf-border);
   box-shadow: 6px 6px 0 var(--leaf-shadow);
   color: var(--leaf-ink);
@@ -1443,16 +1491,48 @@ margin-top: 28px;
   color: var(--pixel-border);
   box-shadow:
     /* parmaklar */
-    8px 0, 12px 0, 20px 0, 24px 0,
-    8px 4px, 12px 4px, 20px 4px, 24px 4px,
-    0 8px, 4px 8px, 28px 8px, 32px 8px,
-    0 12px, 4px 12px, 28px 12px, 32px 12px,
-    /* taban */
-    12px 12px, 16px 12px, 20px 12px,
-    8px 16px, 12px 16px, 16px 16px, 20px 16px, 24px 16px,
-    4px 20px, 8px 20px, 12px 20px, 16px 20px, 20px 20px, 24px 20px, 28px 20px,
-    4px 24px, 8px 24px, 12px 24px, 16px 24px, 20px 24px, 24px 24px, 28px 24px,
-    8px 28px, 12px 28px, 20px 28px, 24px 28px;
+    8px 0,
+    12px 0,
+    20px 0,
+    24px 0,
+    8px 4px,
+    12px 4px,
+    20px 4px,
+    24px 4px,
+    0 8px,
+    4px 8px,
+    28px 8px,
+    32px 8px,
+    0 12px,
+    4px 12px,
+    28px 12px,
+    32px 12px,
+    /* taban */ 12px 12px,
+    16px 12px,
+    20px 12px,
+    8px 16px,
+    12px 16px,
+    16px 16px,
+    20px 16px,
+    24px 16px,
+    4px 20px,
+    8px 20px,
+    12px 20px,
+    16px 20px,
+    20px 20px,
+    24px 20px,
+    28px 20px,
+    4px 24px,
+    8px 24px,
+    12px 24px,
+    16px 24px,
+    20px 24px,
+    24px 24px,
+    28px 24px,
+    8px 28px,
+    12px 28px,
+    20px 28px,
+    24px 28px;
 }
 
 [data-theme="dark"] .polaroid img {
@@ -1497,13 +1577,31 @@ margin-top: 28px;
   height: 3px;
   color: #d9ad59;
   box-shadow:
-    6px 0, 9px 0, 12px 0,
-    3px 3px, 6px 3px, 9px 3px,
-    0 6px, 3px 6px, 6px 6px,
-    0 9px, 3px 9px, 6px 9px,
-    0 12px, 3px 12px, 6px 12px, 9px 12px, 18px 12px,
-    3px 15px, 6px 15px, 9px 15px, 12px 15px, 15px 15px,
-    6px 18px, 9px 18px, 12px 18px;
+    6px 0,
+    9px 0,
+    12px 0,
+    3px 3px,
+    6px 3px,
+    9px 3px,
+    0 6px,
+    3px 6px,
+    6px 6px,
+    0 9px,
+    3px 9px,
+    6px 9px,
+    0 12px,
+    3px 12px,
+    6px 12px,
+    9px 12px,
+    18px 12px,
+    3px 15px,
+    6px 15px,
+    9px 15px,
+    12px 15px,
+    15px 15px,
+    6px 18px,
+    9px 18px,
+    12px 18px;
 }
 
 /* gece açıkken düğmedeki ay güneşe dönüşür */
@@ -1511,10 +1609,20 @@ margin-top: 28px;
   color: #f2cb71;
   box-shadow:
     9px 0,
-    3px 3px, 15px 3px,
-    9px 6px, 6px 6px, 12px 6px,
-    0 9px, 6px 9px, 9px 9px, 12px 9px, 18px 9px,
-    6px 12px, 9px 12px, 12px 12px,
-    3px 15px, 15px 15px,
+    3px 3px,
+    15px 3px,
+    9px 6px,
+    6px 6px,
+    12px 6px,
+    0 9px,
+    6px 9px,
+    9px 9px,
+    12px 9px,
+    18px 9px,
+    6px 12px,
+    9px 12px,
+    12px 12px,
+    3px 15px,
+    15px 15px,
     9px 18px;
 }

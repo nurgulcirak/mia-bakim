@@ -16,20 +16,21 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <main class="card">
       <div class="brand">
         <span> MIA / DAILY</span>
         <button
-        type="button"
-        id="theme-toggle"
-        class="theme-toggle"
-        aria-label="gece teması"
-        aria-pressed="false"
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="gece teması"
+          aria-pressed="false"
         >
-       <span class="pixel-moon" aria-hidden="true"></span>
-       </button>
-       <span>♡</span>
+          <span class="pixel-moon" aria-hidden="true"></span>
+        </button>
+        <span>♡</span>
       </div>
 
       <header class="hero">
@@ -49,17 +50,17 @@
         </div>
       </header>
 
-  <section class="caregiver">
-    <span class="pixel-paw" aria-hidden="true"></span>
-<div>
-  <h2>günün sorumlusu</h2>
-  <p id="caregiver-today"></p>
-  <p id="caregiver-tomorrow"></p>
-</div>
-</section>
+      <section class="caregiver">
+        <span class="pixel-paw" aria-hidden="true"></span>
+        <div>
+          <h2>günün sorumlusu</h2>
+          <p id="caregiver-today"></p>
+          <p id="caregiver-tomorrow"></p>
+        </div>
+      </section>
 
-<div class="section-heading">
-  <h2>bugünün rutini</h2>
+      <div class="section-heading">
+        <h2>bugünün rutini</h2>
         <span></span>
       </div>
       <label class="task">
@@ -125,17 +126,17 @@
       </section>
 
       <section class="shopping">
-      <span class="pixel-fish" aria-hidden="true"></span>
+        <span class="pixel-fish" aria-hidden="true"></span>
         <h2>mia'nın eksikleri</h2>
 
         <form id="shopping-form">
           <input
-          type="text"
-          id="shopping-input"
-          aria-label="eksik olan şey"
-          placeholder="mama, kum, yeni oyuncak..."
-          maxlength="48"
-          autocomplete="off"
+            type="text"
+            id="shopping-input"
+            aria-label="eksik olan şey"
+            placeholder="mama, kum, yeni oyuncak..."
+            maxlength="48"
+            autocomplete="off"
           />
           <button type="submit">ekle</button>
         </form>
@@ -174,11 +175,9 @@
         </div>
       </section>
       <div class="backup">
-        <button type="button"
-        id="export-data">yedek indir</button>
+        <button type="button" id="export-data">yedek indir</button>
         <label for="import-data">yedek yükle</label>
-        <input type="file" id="import-data"
-        accept="application/json,.json" />
+        <input type="file" id="import-data" accept="application/json,.json" />
         <p id="backup-message" role="status"></p>
       </div>
       <footer>mia için, nurgül'den sevgiyle ♡</footer>
